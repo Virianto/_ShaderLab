@@ -70,7 +70,7 @@ MonoBehaviour:
     x: 209
     y: -554
     width: 914
-    height: 2108
+    height: 2115
 --- !u!114 &114350483966674978
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94,7 +94,7 @@ MonoBehaviour:
   - {fileID: 114350483966674979}
   - {fileID: 114350483966674980}
   - {fileID: 114350483966674981}
-  Asset: {fileID: -3256353808211938606, guid: a948e0780b7929c42aa5694c05d80b82, type: 3}
+  Asset: {fileID: -3256353808211938606, guid: cff6d5308efbcfa45a686e143ba06aa3, type: 3}
 --- !u!114 &114350483966674979
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -273,7 +273,7 @@ MonoBehaviour:
   - {fileID: 114350483966675005}
   - {fileID: 114350483966675015}
   - {fileID: 114350483966675031}
-  m_UIPosition: {x: 699, y: -276}
+  m_UIPosition: {x: 699, y: -273}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -756,7 +756,7 @@ MonoBehaviour:
   - {fileID: 114350483966674999}
   - {fileID: 114350483966675047}
   dataType: 0
-  capacity: 10000
+  capacity: 824921
   stripCapacity: 1
   particlePerStripCount: 128
   needsComputeBounds: 0
@@ -1081,7 +1081,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"obj":{"fileID":6918954641851045129,"guid":"a948e0780b7929c42aa5694c05d80b82","type":3}}'
+      m_SerializableObject: '{"obj":{"fileID":6918954641851045129,"guid":"cff6d5308efbcfa45a686e143ba06aa3","type":3}}'
     m_Space: -1
   m_Property:
     name: attributeMap
@@ -1453,7 +1453,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"obj":{"fileID":-2231058418007342408,"guid":"a948e0780b7929c42aa5694c05d80b82","type":3}}'
+      m_SerializableObject: '{"obj":{"fileID":-2231058418007342408,"guid":"cff6d5308efbcfa45a686e143ba06aa3","type":3}}'
     m_Space: -1
   m_Property:
     name: attributeMap
@@ -2848,7 +2848,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
+      m_SerializableObject: False
     m_Space: -1
   m_Property:
     name: _vfx_enabled
@@ -3421,7 +3421,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
+      m_SerializableObject: False
     m_Space: -1
   m_Property:
     name: _vfx_enabled
