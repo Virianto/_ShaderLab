@@ -500,8 +500,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::B_LogoVFXGraphController
   _particlesLifetime: 4
-  _turbulenceIntensity: 3
-  _turbulenceFrequency: 3
+  _turbulenceIntensity: 5
+  _turbulenceFrequency: 4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

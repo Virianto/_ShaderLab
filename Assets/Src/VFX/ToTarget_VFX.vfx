@@ -149,7 +149,7 @@ MonoBehaviour:
   - {fileID: 114350483966674979}
   - {fileID: 114350483966674980}
   - {fileID: 114350483966674981}
-  Asset: {fileID: -3256353808211938606, guid: f071fe34442656c4bbf4fc7ce5965af0, type: 3}
+  Asset: {fileID: -3256353808211938606, guid: cff6d5308efbcfa45a686e143ba06aa3, type: 3}
 --- !u!114 &114350483966674979
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1138,7 +1138,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"obj":{"fileID":-2231058418007342408,"guid":"f071fe34442656c4bbf4fc7ce5965af0","type":3}}'
+      m_SerializableObject: '{"obj":{"fileID":-2231058418007342408,"guid":"cff6d5308efbcfa45a686e143ba06aa3","type":3}}'
     m_Space: -1
   m_Property:
     name: attributeMap
@@ -2329,7 +2329,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 1
+      m_SerializableObject: -2.67
     m_Space: -1
   m_Property:
     name: Intensity
@@ -2398,7 +2398,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 1
+      m_SerializableObject: 2.35
     m_Space: -1
   m_Property:
     name: frequency
@@ -4704,7 +4704,7 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"obj":{"fileID":6918954641851045129,"guid":"f071fe34442656c4bbf4fc7ce5965af0","type":3}}'
+      m_SerializableObject: '{"obj":{"fileID":6918954641851045129,"guid":"cff6d5308efbcfa45a686e143ba06aa3","type":3}}'
     m_Space: -1
   m_Property:
     name: attributeMap

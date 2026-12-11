@@ -41,16 +41,15 @@ public class B_LogoVFXGraphController : MonoBehaviour
     /// </summary>
     void Start()
     {        
-        _visualEffect.SetFloat("_lifeTime", _particlesLifetime);        
+        _visualEffect.SetFloat("_lifeTime", _particlesLifetime);
+        _visualEffect.SetFloat("_turbulenceFrequency", _turbulenceFrequency);
     }
 
     void Update()
     {
         _turbulenceIntensity = Mathf.Clamp(_turbulenceIntensity - Time.deltaTime, 0, 10);
-        //_turbulenceFrequency = Mathf.Clamp(_turbulenceFrequency - Time.deltaTime, 0, 10);
 
-        _visualEffect.SetFloat("_turbulenceIntensity", _turbulenceIntensity);
-        _visualEffect.SetFloat("_turbulenceFrequency", _turbulenceFrequency);
+        _visualEffect.SetFloat("_turbulenceIntensity", _turbulenceIntensity);        
     }
 
     #endregion
