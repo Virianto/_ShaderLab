@@ -47,7 +47,7 @@ public class B_LogoVFXGraphController : MonoBehaviour
     void Update()
     {
         _turbulenceIntensity = Mathf.Clamp(_turbulenceIntensity - Time.deltaTime, 0, 10);
-        _turbulenceFrequency = Mathf.Clamp(_turbulenceFrequency - Time.deltaTime, 0, 10);
+        //_turbulenceFrequency = Mathf.Clamp(_turbulenceFrequency - Time.deltaTime, 0, 10);
 
         _visualEffect.SetFloat("_turbulenceIntensity", _turbulenceIntensity);
         _visualEffect.SetFloat("_turbulenceFrequency", _turbulenceFrequency);
