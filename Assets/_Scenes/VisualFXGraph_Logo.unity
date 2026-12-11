@@ -379,6 +379,7 @@ GameObject:
   - component: {fileID: 2018844109}
   - component: {fileID: 2018844111}
   - component: {fileID: 2018844110}
+  - component: {fileID: 2018844112}
   m_Layer: 0
   m_Name: Logo_VFX
   m_TagString: Untagged
@@ -486,6 +487,21 @@ VisualEffect:
       m_Array: []
     m_Bool:
       m_Array: []
+--- !u!114 &2018844112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018844108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5180e253c510c9543a4cdfa476bd4fa4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::B_LogoVFXGraphController
+  _particlesLifetime: 4
+  _turbulenceIntensity: 3
+  _turbulenceFrequency: 3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.VFX;
 
 /// <summary>
-/// Modifies several properties from the VFX Graph of the object attached to this script
+/// Modifies several PROPERTIES from the VFX Graph of the object attached to this script
 /// </summary>
 public class B_LogoVFXGraphController : MonoBehaviour
 {
@@ -37,11 +37,20 @@ public class B_LogoVFXGraphController : MonoBehaviour
     }
 
     /// <summary>
-    /// Link values between exposed properties and self script configuration
+    /// Link values between exposed PROPERTIES and self script configuration
     /// </summary>
     void Start()
+    {        
+        _visualEffect.SetFloat("_lifeTime", _particlesLifetime);        
+    }
+
+    void Update()
     {
-        _visualEffect.SetFloat("_lifeTime", _particlesLifetime);
+        _turbulenceIntensity = Mathf.Clamp(_turbulenceIntensity - Time.deltaTime, 0, 10);
+        _turbulenceFrequency = Mathf.Clamp(_turbulenceFrequency - Time.deltaTime, 0, 10);
+
+        _visualEffect.SetFloat("_turbulenceIntensity", _turbulenceIntensity);
+        _visualEffect.SetFloat("_turbulenceFrequency", _turbulenceFrequency);
     }
 
     #endregion
